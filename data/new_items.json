@@ -1,17 +1,32 @@
 [
   {
-    "title": "Slow Horses - Season 6",
-    "year": "2026",
-    "type": "season",
+    "title": "Cure",
+    "year": "1997",
+    "type": "film",
     "rating": "4",
-    "ratingDate": "07.12.2026",
-    "url": "https://www.csfd.cz/film/987588-slow-horses/1759108-season-6/prehled/",
+    "ratingDate": "10.12.2026",
+    "url": "https://www.csfd.cz/film/86714-cure/prehled/",
     "imdb_id": "",
     "imdb_url": "",
-    "original_title": "",
-    "genre": "Drama  Krimi  Thriller",
-    "director": "Adam Randall",
-    "cast": "Gary Oldman, Jack Lowden, Kristin Scott Thomas, Saskia Reeves, Christopher Chung, Aimee-Ffion Edwards, Joanna Scanlan, Hugo Weaving",
-    "description": ""
+    "original_title": "キュア\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
+    "genre": "Krimi  Thriller  Horor  Mysteriózní",
+    "director": "Kijoši Kurosawa",
+    "cast": "Kódži Jakušo, Masato Hagiwara, Jukidžiró Hotaru, Ren Ósugi, Taró Suwa, Makoto Togaši, Tecuši Tanaka, Joriko Dóguči",
+    "description": "Detektiv Kenichi Takabe vyšetřuje brutální vraždu prostitutky. Pachatel si není schopen vzpomenout, že vraždu spáchal. Za poslední měsíc je to už třetí vražda se stejnými znaky."
+  },
+  {
+    "title": "Vzhlížet ke hvězdám",
+    "year": "2026",
+    "type": "film",
+    "rating": "3",
+    "ratingDate": "10.12.2026",
+    "url": "https://www.csfd.cz/film/1610745-vzhlizet-ke-hvezdam/prehled/",
+    "imdb_id": "",
+    "imdb_url": "",
+    "original_title": "The Dog Stars\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
+    "genre": "Akční  Dobrodružný  Sci-Fi  Thriller  Drama",
+    "director": "Ridley Scott",
+    "cast": "Jacob Elordi, Margaret Qualley, Josh Brolin, Guy Pearce, Allison Janney, Benedict Wong, Ewen Bremner, Sam Spruell",
+    "description": "Ve strhujícím epickém thrilleru Vzhlížet ke hvězdám vypráví Ridley Scott příběh Higa (Jacob Elordi), mladého pilota, který si spolu s vojenským specialistou na přežití Bangleym (Josh Brolin) vybudoval..."
   }
 ]
