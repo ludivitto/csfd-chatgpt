@@ -1,5 +1,20 @@
 [
   {
+    "title": "Galeristka",
+    "year": "2026",
+    "type": "film",
+    "rating": "3",
+    "ratingDate": "13.12.2026",
+    "url": "https://www.csfd.cz/film/1671330-galeristka/prehled/",
+    "imdb_id": "",
+    "imdb_url": "",
+    "original_title": "The Gallerist",
+    "genre": "Drama  Krimi  Komedie  Thriller",
+    "director": "Cathy Yan",
+    "cast": "Natalie Portman, Jenna Ortega, Youssef Kerkour, Zach Galifianakis, Da'Vine Joy Randolph, Catherine Zeta-Jones, Sterling K. Brown, Daniel Brühl",
+    "description": "Vypočítavá galeristka si chce zachránit kariéru, a tak na uměleckém veletrhu Art Basel v Miami vystaví mrtvolu. Přitáhne tím pozornost influencerů i policie."
+  },
+  {
     "title": "Cure",
     "year": "1997",
     "type": "film",
