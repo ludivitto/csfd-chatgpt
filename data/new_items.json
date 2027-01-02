@@ -1,17 +1,47 @@
 [
   {
-    "title": "Ve jménu jiného",
-    "year": "2026",
+    "title": "Vánoční skřítek",
+    "year": "2003",
     "type": "film",
     "rating": "4",
-    "ratingDate": "28.12.2026",
-    "url": "https://www.csfd.cz/film/1925595-ve-jmenu-jineho/prehled/",
+    "ratingDate": "01.01.2027",
+    "url": "https://www.csfd.cz/film/70064-vanocni-skritek/prehled/",
     "imdb_id": "",
     "imdb_url": "",
-    "original_title": "En nombre de otro\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
-    "genre": "Krimi  Drama  Mysteriózní  Thriller",
-    "director": "Oriol Paulo",
-    "cast": "Eduard Fernández, Mario Casas, Blanca Suárez, Nicolás Francella, Alexandra Jiménez, Blanca Parés, Javier Beltrán, Ana Wagener",
-    "description": "Chlápek se přijde přiznat na policejní stanici a brzy prozradí rafinované spiknutí, které odstartuje zvrácenou hru, co souvisí s prapodivnou vraždou."
+    "original_title": "Elf\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
+    "genre": "Komedie  Rodinný  Fantasy",
+    "director": "Jon Favreau",
+    "cast": "Will Ferrell, James Caan, Zooey Deschanel, Mary Steenburgen, Bob Newhart, Kristian Ayre, Will McCormack, Edward Asner",
+    "description": "Jako malého ho odvezli na Severní pól, kde ho vychoval táta skřítek (Bob Newhart). Ale Buddy (Will Ferrell) časem zjistí, že je jiný než ostatní skřítci."
+  },
+  {
+    "title": "Zoolander No. 2",
+    "year": "2016",
+    "type": "film",
+    "rating": "2",
+    "ratingDate": "01.01.2027",
+    "url": "https://www.csfd.cz/film/277628-zoolander-no-2/prehled/",
+    "imdb_id": "",
+    "imdb_url": "",
+    "original_title": "Zoolander No. 2\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
+    "genre": "Komedie",
+    "director": "Ben Stiller",
+    "cast": "Ben Stiller, Owen Wilson, Will Ferrell, Penélope Cruz, Kristen Wiig, Milla Jovovich, Justin Theroux, Benedict Cumberbatch",
+    "description": "Uběhlo deset let a Derekovi (Ben Stiller), ani jeho kámošovi Hanselovi (Owen Wilson) už ve světě modelingu dávno pšenka nekvete. Pro něj jsou odepsaní a mrtví."
+  },
+  {
+    "title": "Vocasy na tripu",
+    "year": "2023",
+    "type": "film",
+    "rating": "3",
+    "ratingDate": "01.01.2027",
+    "url": "https://www.csfd.cz/film/1147997-vocasy-na-tripu/prehled/",
+    "imdb_id": "",
+    "imdb_url": "",
+    "original_title": "Strays\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tvíce",
+    "genre": "Komedie",
+    "director": "Josh Greenbaum",
+    "cast": "Will Ferrell, Jamie Foxx, Isla Fisher, Randall Park, Will Forte, Brett Gelman, Rob Riggle, Josh Gad",
+    "description": "Reg je extrémně roztomilý pes, bohužel jeho majitel Doug si to nemyslí, a tak se ho pokouší zbavit. Naloží vždycky Rega do dodávky, popojede s ním, hodí mu tenisák, a než hafan stačí přiběhnout zpátky..."
   }
 ]
